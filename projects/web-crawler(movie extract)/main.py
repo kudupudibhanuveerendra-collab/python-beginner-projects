@@ -2,7 +2,7 @@ import requests
 import lxml
 from bs4 import BeautifulSoup
 import BeautifulSoup
-from xlwt
+import xlwt
 import *
 workbook = Workbook(encoding = 'utf-8')
 table = workbook.add_sheet('data')
