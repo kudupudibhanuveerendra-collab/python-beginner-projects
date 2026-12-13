@@ -1,10 +1,10 @@
 import requests
 import lxml
-from  BeautifulSoup
+from bs4 import BeautifulSoup
 import xlwt
+
+workbook = xlwt.Workbook(encoding='utf-8')
 table = workbook.add_sheet('data')
-table.write(0, 0, 'Number')
-table.write(0, 1, 'movie_url')
 table.write(0, 2, 'movie_name')
 table.write(0, 3, 'movie_introduction')
 line = 1
