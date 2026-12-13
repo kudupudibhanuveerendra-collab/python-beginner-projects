@@ -1,6 +1,6 @@
 import requests
 import lxml
-from bs4 import BeautifulSoup
+from  BeautifulSoup
 import xlwt
 table = workbook.add_sheet('data')
 table.write(0, 0, 'Number')
